@@ -2,11 +2,11 @@ import SplitWords from '@/components/SplitWords'
 import { pad } from '@/lib/pad'
 
 const LINKS = [
-  { label: 'tewairama@pm.me ↗', href: 'mailto:tewairama@pm.me' },
-  { label: 'CV ↗', href: '/Ali_Harrison_CV.pdf' },
-  { label: 'LinkedIn ↗', href: 'https://linkedin.com/in/te-wairama' },
+  { label: 'ali@tewairama.digital ↗', href: 'mailto:ali@tewairama.digital' },
+  { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/tewairama-digital/' },
   { label: 'GitHub ↗', href: 'https://github.com/ali-harrison' },
   { label: 'instagram.com/tewairama.digital ↗', href: 'https://instagram.com/tewairama.digital/' },
+  { label: 'CV ↗', href: '/Ali_Harrison_CV.pdf' },
 ]
 
 export default function ContactPage() {
